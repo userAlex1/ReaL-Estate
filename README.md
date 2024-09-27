@@ -61,14 +61,3 @@ python manage.py createsuperuser
 
 <hr>
 
-
-
-### Screenshots
-
-![Home](https://github.com/nimadorostkar/Django-RealEstate/blob/master/screenshots/1.png)
-
-![Items](https://github.com/nimadorostkar/Django-RealEstate/blob/master/screenshots/2.png)
-
-![Admin](https://github.com/nimadorostkar/Django-RealEstate/blob/master/screenshots/3.png)
-
-![Admin](https://github.com/nimadorostkar/Django-RealEstate/blob/master/screenshots/4.png)
